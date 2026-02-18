@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────────
+# SecureVault Password Manager — Python Dependencies
+# ─────────────────────────────────────────────────────────────
+#
+# Core cryptography (mandatory)
+# ─────────────────────────────
+# cryptography ≥ 41.0 provides AES-256-GCM via AESGCM, backed by
+# OpenSSL. It is the industry-standard Python cryptography library,
+# maintained by the Python Cryptographic Authority (PyCA).
+cryptography>=41.0.0
+
+# ─────────────────────────────
+# Optional — clipboard support
+# ─────────────────────────────
+# pyperclip enables auto-copy of passwords to the system clipboard.
+# The manager degrades gracefully if this is not installed.
+pyperclip>=1.8.2
+
+# ─────────────────────────────
+# Optional — coloured terminal
+# ─────────────────────────────
+# colorama translates ANSI escape codes on Windows.
+# Not required on macOS/Linux.
+colorama>=0.4.6; sys_platform == "win32"
